@@ -1,5 +1,5 @@
 <!-- Baner -->
-![Andrés Rios, Data & AI](images/github_background.jpg)
+![Andrés Rios](images/github_background.jpg)
 
 <!-- Social Media -->
 <a href="https://www.linkedin.com/in/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/linkedin.png" alt="LinkedIn" width="40" /></a>
@@ -9,18 +9,19 @@
 <a href="https://www.instagram.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/instagram.png" alt="Instagram" width="40" /></a>
 
 
-# Andrés Rios · Data & AI for startups
+# Andrés Rios · Building Azollon
 
 **[ariosramirez.online](https://ariosramirez.online/en)** · [en español](https://ariosramirez.online/es) · Córdoba, Argentina
 
 ## 🚀 About Me
 
-I'm Andrés Rios, a data and AI leader with 8+ years of experience building data teams, data platforms and AI products, mostly at startups.
+I'm Andrés Rios, a builder who solves problems with products. Right now I'm focused on **[Azollon](https://azollon.com)**, a B2B ordering platform for distributors, with AI assistants.
+
+Behind it are 8+ years in data and AI, mostly at startups:
 
 * **Beek** (audiobook startup backed by Y Combinator): built and led the data team for nearly 4 years. The recommendation system raised user engagement by 30%, and moving the ML pipelines to dbt and Airflow cut processing time by 70%.
 * **Mercado Libre**: built fraud detection models that prevented $750K in losses.
 * **Mutt Data**: led a team of 7 working on Databricks, credit scoring and anomaly detection.
-* **[Azollon](https://azollon.com)**: a B2B ordering platform for distributors, with AI assistants.
 
 ## 🔧 What I Work With
 * **Data platforms:** dbt, Airflow, BigQuery, Redshift, Databricks
