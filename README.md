@@ -15,7 +15,7 @@
 
 ## 🚀 About Me
 
-I'm Andrés Rios, an entrepreneur and the founder of **[Azollon](https://azollon.com)**, a B2B platform where distributors and wholesalers take orders and load them into their ERP. I solve problems by building products with data and AI.
+I'm Andrés Rios, an entrepreneur and the founder of **[Azollon](https://azollon.com)**, a B2B platform for distributors and wholesalers. We build an ordering app with each business's own brand, integrated with their ERP, and we are rolling out AI in stages that helps place orders in that app. I solve problems by building products with data and AI.
 
 Behind it are 8+ years in data and AI, mostly at startups:
 
