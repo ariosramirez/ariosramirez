@@ -9,13 +9,13 @@
 <a href="https://www.instagram.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/instagram.png" alt="Instagram" width="40" /></a>
 
 
-# Andrés Rios · Building Azollon
+# Andrés Rios · Founder of Azollon
 
 **[ariosramirez.online](https://ariosramirez.online/en)** · [en español](https://ariosramirez.online/es) · Córdoba, Argentina
 
 ## 🚀 About Me
 
-I'm Andrés Rios, a builder who solves problems with products. Right now I'm focused on **[Azollon](https://azollon.com)**, a B2B ordering platform for distributors, with AI assistants.
+I'm Andrés Rios, founder of **[Azollon](https://azollon.com)**, a B2B platform where distributors and wholesalers take orders and load them into their ERP. I solve problems by building products with data and AI.
 
 Behind it are 8+ years in data and AI, mostly at startups:
 
