@@ -1,35 +1,31 @@
 <!-- Baner -->
-![baner](images/github_background.jpg)
+![Andrés Rios, Data & AI](images/github_background.jpg)
 
 <!-- Social Media -->
-<a href="https://www.linkedin.com/in/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/linkedin.png" width="40" /></a>
-<a href="https://github.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/github-sign.png" width="40" /></a>
-<a href="mailto:ariosramirez.data@gmail.com"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/gmail.png" width="40" /></a>
-<a href="https://twitter.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/twitter.png" width="40" /></a>
-<a href="https://www.instagram.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/instagram.png" width="40" /></a>
+<a href="https://www.linkedin.com/in/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/linkedin.png" alt="LinkedIn" width="40" /></a>
+<a href="https://github.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/github-sign.png" alt="GitHub" width="40" /></a>
+<a href="mailto:ariosramirez.data@gmail.com"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/gmail.png" alt="Email" width="40" /></a>
+<a href="https://twitter.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/twitter.png" alt="X" width="40" /></a>
+<a href="https://www.instagram.com/ariosramirez"><img src="https://github.com/ariosramirez/ariosramirez/blob/main/images/logos/instagram.png" alt="Instagram" width="40" /></a>
 
 
----
+# Andrés Rios · Data & AI for startups
 
-<!-- Who I am -->
-
----
-
-# Hi there, I'm Andres Rios! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+**[ariosramirez.online](https://ariosramirez.online/en)** · [en español](https://ariosramirez.online/es) · Córdoba, Argentina
 
 ## 🚀 About Me
 
-I'm Andres Rios, a Data Lead with over 6 years of experience building and leading high-performing data teams from scratch. I drive innovation across diverse industries like fintech, content, tech, and beverage distribution by developing predictive models, scalable data solutions, and actionable insights. My focus is on aligning data initiatives with strategic goals to deliver measurable business impact, such as significantly reducing ETL processing times and operational costs. Passionate about leveraging data, ML, and robust engineering practices (Airflow, dbt, BigQuery, MLflow) to solve complex challenges.
+I'm Andrés Rios, a data and AI leader with 8+ years of experience building data teams, data platforms and AI products, mostly at startups.
 
-## 🔧 Current Focus
-* **Building Robust Recommendation Models:** Enhancing user experience with personalized content.
-* **Developing Impactful ML Projects:** Delivering measurable value and actionable insights.
-* **Scalable Data Warehouses:** Designing and implementing solutions using BigQuery, dbt, and Airflow.
-* **Team Empowerment:** Mentoring and fostering professional growth.
+* **Beek** (audiobook startup backed by Y Combinator): built and led the data team for nearly 4 years. The recommendation system raised user engagement by 30%, and moving the ML pipelines to dbt and Airflow cut processing time by 70%.
+* **Mercado Libre**: built fraud detection models that prevented $750K in losses.
+* **Mutt Data**: led a team of 7 working on Databricks, credit scoring and anomaly detection.
+* **[Azollon](https://azollon.com)**: a B2B ordering platform for distributors, with AI assistants.
 
-## 🌱 Currently Learning
-* **Product Growth Concepts:** Improving the impact and outcomes of team initiatives.
-* **Business Acumen & Leadership:** Driving strategic initiatives and effective decision-making.
+## 🔧 What I Work With
+* **Data platforms:** dbt, Airflow, BigQuery, Redshift, Databricks
+* **Machine learning:** recommendation systems, fraud detection, NLP, MLflow
+* **AI agents:** LangChain, LangGraph, RAG, LangSmith evaluations
 
 ## 🤝 Let's Collaborate!
 I'm enthusiastic about collaborating on impactful Open Source projects or tackling challenging data science/ML problems. Let's connect and create together!
@@ -45,6 +41,7 @@ I'm always looking for fresh perspectives and assistance with complex data scien
 * Robotics Applications
 
 ## 📫 Get In Touch
+* **Web:** [ariosramirez.online](https://ariosramirez.online/en)
 * **Email:** [ariosramirez.data@gmail.com](mailto:ariosramirez.data@gmail.com)
 * **X/Twitter:** [@ariosramirez](https://www.x.com/ariosramirez)
 * **LinkedIn:** [linkedin.com/in/ariosramirez](https://linkedin.com/in/ariosramirez)
@@ -52,13 +49,7 @@ I'm always looking for fresh perspectives and assistance with complex data scien
 
 ---
 
----
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css">
-
 [![Ariosramirez's GitHub stats](https://github-readme-stats.vercel.app/api?username=ariosramirez&count_private=true&theme=dark)](https://github.com/ariosramirez)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ariosramirez&count_private=true&theme=dark&exclude_repo=Meetup-pyspark-Optimus,Calidad_Educativa_Argentina,ciencia_datos_acamica_cordoba,Hotel-booking-demand-challenge,ProyectoCoder,latam-challenge,time-series,recom-beek-flask)](https://github.com/ariosramirez?tab=repositories)
 
-![Andres's Github Profile Views](https://komarev.com/ghpvc/?username=ariosramirez&color=blueviolet)  
-<a href="https://github.com/jstrieb/github-stats">
-
+![Andres's Github Profile Views](https://komarev.com/ghpvc/?username=ariosramirez&color=blueviolet)
